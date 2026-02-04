@@ -1,0 +1,1 @@
+# ClassLibraryCompany с сериализацией
